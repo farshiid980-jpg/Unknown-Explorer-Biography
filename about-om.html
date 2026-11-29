@@ -5,6 +5,14 @@
         
         <title>Unknown Explorer | Detals</title>
         
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TBMCZM3F"></script>
+        
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
     </head>
     
     <link rel="stylesheet"href="om-style.css">
@@ -22,8 +30,11 @@
         <p class="song"> <b></bdo>Please Play song before read Now continue ^⁠_⁠^👇🏻 </p>
         
         <audio id="audio" controls >
-            <source src="my fav song .mp3" type="audio/mpeg">
+            
+            <source src="WARNING__Official_.mp3" type="audio/mpeg">
+                
                 Audio Not Supported Yet
+                
                 </audio>
         
        <p class="about"> » Mr.Om Sharma unhe log <b> Chota Pandit ji </b> ke naam se bhi jante hai. unka janm <b>6 April 2009</b> ko hua thaa. Vaha India ke capital city <b>Delhi</b> me paida hua thee. Unke pita ka naam <b> Mr.Anil Sharma</b> hai. Vaha abhi delhi ke <b>Uttam nagar</b> ilake me rahete hai.<br><br>
@@ -49,17 +60,22 @@
         <h1 id="thanks">Thanks For Reading Our Biography About Om Sharma 😍</h1>
         
          <h3><i><b>Please drop feedback our tell us about new people we will find out there biography And Please Subscribe Us ❤️</b></i></h3>
+         
         <br>
         
-        <form>
+        <form id="feedbackForm">
             
             <label style="margin:0px"for="Feedback"><b><u>Feedback</u>:</b></b></label><br>
             <textarea id="Feedback" name="Feedback" rows="4" cols="48" placeholder="Yaha type kare..."required></textarea>
+            
             <br><br>
             
-            <button onclick="alert('Thanks For Feedback.')" class="coustom-btn"type="submit"><b>Submit</button>
+            <button class="coustom-btn"type="submit"><b>Submit</button>
             
          </form>
+         
+         <div id="feedbackSuccess" style="display: none; color: black; margin-top: 15px; font-weight: bold;"></div>
+         
          <br><br>
          
         <a href="index.html">
@@ -67,8 +83,19 @@
         </a>
         
         <footer>
+            
             <h2><p><b>Unknown Explorer, Copyright &copy; 2026</h2></b></p>
+            
         </footer> 
+        
+        <script>
+            
+            let visited =("2 page visited successfully")
+            console.log(visited)
+            
+        </script>
+        
+        <script src="script.js"></script>
         
     </body>
 </html>

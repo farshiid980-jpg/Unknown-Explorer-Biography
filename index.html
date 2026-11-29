@@ -3,13 +3,15 @@
     <head>
         
         <meta charset="utf-8">
+        
         <meta name="unknown Explorer" content="biography project of om sharma">
         
         <title>Unknown Explorer</title>
         
-        <link rel="stylesheet" href="om-style.css">
+        <link rel="stylesheet" href="om-style.css">                
         
         <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TBMCZM3F"></script>
+        
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -17,13 +19,16 @@
 </script>
 
     </head>
+    
     <body>
-
-        
+   
         <h1 class="unknown">Unknown explorer Biography </h1>
         <br>
         
-        <h1 id="welcome"><b>★ Hello ! 👋🏻 Welcome To our website.</b></h1>
+     <h1 id="welcome"><b>★ Hello ! 👋🏻 Welcome To our website.</b></h1>
+        
+<button onclick="changeWelcomeText()" class="subscribe-btn">Click for Magic! ✨</button>
+
         
        <h2 style="margin-left:10px"><b> This is my First Biography Project about my friend and this is test website if we successfully rated ⭐ so we launch our main Original website.</b></h2>
        
@@ -36,36 +41,53 @@
                 
                 <button class="click-btn"> <b>Click hear to know more !</button>
             </a>
+            
         </div>
         
         <h3>👆🏻 Click the button you will find out abouts om and their livelihood.</h3>
        
         <h2 class="support"><b><ol><i>Please Support us to Subscribe!</i></ol></b></h2>
-        
-        <form>
+
+
+            <form id="myForm">   
+                       
             <label for="Full Name"><b><u>Full Name</u>:</b></label>
-            <input type="text" id="Full Name" name="Full name" placeholder="Apna naam likhein..." required>
+            <input type="text" id="fullName" name="Full name" placeholder="Apna naam likhein..." required>
             <br><br>
             
             <label for="user email"><b><u>    E-mail Address</u>:</b></label>
-            <input type="email" id="user email" name="email" placeholder="example@domainname.com" required>
+            <input type="email" id="userEmail" name="email" placeholder="example@domainname.com" required>
             <br><br>
             
             <b>Please Enter Name or email.Then Press The Subscribe Button ❤️.</b>
             <br><br>
+                
+                 <button type="submit"
+               class="subscribe-btn"><b><h3>Subscribe !</h3></b>
+               </button>               
             
-            <button type="submit"class="subscribe-btn"onclick="alert('Thanks For Subscribing To Our Website ♥️')"><b><h3>Subscribe !</h3></b></button>
-            <br><br>
+            <br><br>   
+            <!-- Home page ka success message -->
+<div id="homeSuccess" style="display: none; color: white; margin-top: 10px; font-weight: bold;Font-size:large; background-color: black;border:2px solid grey; padding:10px"></div>     
             
         </form>
          
         <footer>
+            
            <h2> <p><b>Unknown Explorer, Copyright &copy; 2026</h2></b></p>
+           
         </footer>
         
         <br>
    
-   <a href="https://info.flagcounter.com/Hh5y"><img id="counter" src="https://s05.flagcounter.com/count/Hh5y/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_4/viewers_0/labels_0/pageviews_0/flags_0/percent_0/" alt="Flag Counter" border="0"></a>
+   <img id="counter" src="https://s05.flagcounter.com/count/Hh5y/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_4/viewers_0/labels_0/pageviews_0/flags_0/percent_0/" alt="Flag Counter" border="0">
+   
+   <script>
+       let visited = ("visited successfully")
+       console.log (visited) 
+   </script>
+
+<script src="script.js"></script>
 
     </body>
 </html> 

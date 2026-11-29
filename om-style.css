@@ -34,14 +34,17 @@ border: 2px solid black;
 
 
 .subscribe-btn {
-background-color: maroon;
+background-color: #ff555f;
     color: white;
     font-size: large;
     text-align: center;
     border-radius: 20px;
     border:solid black;
+    padding: 12px 12px;
+    margin: 5px;
+    display: block;
     cursor: pointer;
-    transition: background-color 0.5s ease , transform 0.5s ease;
+    transition: background-color 0.2s ease , transform 0.2s ease;
   
 }
 
@@ -51,6 +54,7 @@ background: red;
 color: white;
 border:solid black;
 transform: scale(1.10);
+
 
 }
 
@@ -78,8 +82,9 @@ transform: scale(1.05);
 background-color:#575f5fed;
 color: White;
 font-size:large; 
-padding:10px;
+padding:9px;
 margin-bottom:5px;
+margin-left: 1px;
 border-radius:50px;
 cursor: pointer;
 transition: background 0.5s ease,transform 0.5s ease ;
@@ -131,7 +136,7 @@ text-transform: uppercase;
 
 .img {
 height:80%;
-width:auto;
+width:100%;
 text-align:center;
 background:#ffd5bf;
 border: solid;
@@ -144,7 +149,7 @@ border-radius:20px;
 background:#575f5fed;
 color: white;
 padding: 20px;
-margin:20px;
+margin: 40px 5px 10px 5px;
 font: large;
 border-radius: 50px;
 border:5px solid black;
@@ -168,6 +173,8 @@ background:#aaffb5;
 border:5px solid black;
 border-radius:20px;
 text-transform :capitalize;
+padding-top: 15px;
+padding-bottom: 15px;
 
 
 }
@@ -274,6 +281,49 @@ border: double brown;
 }
 
 
+#counter {
+margin: auto;
+border: 5px solid black ;
+border-radius: 10px;
+padding: 20px;
+background: skyblue;
+
+}
 
 
-            
+
+/* --- Mobile Responsive Code --- */
+@media screen and (max-width: 600px) {
+    body {
+        padding: 5px; /* Mobile par side margins kam karne ke liye */
+    }
+    
+    form {
+        width: 100%; /* Form poori screen ki width le lega */
+    }
+
+    input[type="text"], 
+    input[type="email"], 
+    textarea {
+        width: 100% !important; /* Inputs choti screen par poori jagah lenge */
+        box-sizing: border-box;
+    }
+
+    button {
+        width: 100%; /* Button bhi mobile par bada aur easily clickable ho jayega */
+    }
+
+
+/* Yeh code sirf mobile screen (600px ya usse choti screen) par chalega */
+@media screen and (max-width: 600px) {
+    .subscribe-btn {
+        width: 100% !important; /* Sirf mobile par poori width lega */
+        display: block;
+        
+     }
+
+
+
+
+
+
