@@ -5,6 +5,7 @@
         
         // 2. JavaScript ki madad se uska text/content badal diya
         myHeading.innerHTML = "<b>🚀 Awesome! You activated JavaScript!</b>";
+        console.log(myHeading)
     }
 
 
@@ -22,8 +23,13 @@ if (form) {
 
         submitBtn.disabled = true;
         submitBtn.innerHTML = "<b><h3>Sending...</h3></b>";
+        
+        console.log(name)
+        console.log(submitBtn)
+        console.log(originalText)
 
         let formData = new FormData(form);
+        console.log(formData);
 
         fetch("https://formspree.io/f/mqpqople", {
             method: 'POST',
@@ -75,6 +81,7 @@ if (feedbackForm) {
             headers: {
                 'Accept': 'application/json'
             }
+            
         }).then(response => {
             submitBtn.disabled = false;
             submitBtn.innerHTML = originalText;
@@ -95,3 +102,7 @@ if (feedbackForm) {
         });
     });
 }
+  
+  
+  
+  
